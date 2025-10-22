@@ -1,0 +1,25 @@
+﻿@{
+    ViewData["Title"] = "Chat";
+}
+<form method="post" action="/Announcement/Send">
+<div class="container">
+    <div class="row p-1">
+        <div class="col-1">Title</div>
+        <div class="col-5"><input type="text" name="title"/></div>
+    </div>
+    <div class="row p-1">
+        <div class="col-1">Content</div>
+        <div class="col-5"><input type="text"  name="content" /></div>
+    </div>
+    <div class="row p-1">
+        <div class="col-6 text-end">
+            <input type="submit" id="sendButton" value="Send Message" />
+        </div>
+    </div>
+</form>
+</div>
+
+@section scripts {
+    <script src="~/js/signalr/dist/browser/signalr.js"></script>
+    <script src="~/js/chat.js"></script>
+}
